@@ -1,4 +1,4 @@
-**Clases en Python**
+## **Clases en Python**
 
 Python es un lenguaje que soporta programación orientada a objetos, siendo las clases y los objetos sus principales bloques de desarrollo.
 
