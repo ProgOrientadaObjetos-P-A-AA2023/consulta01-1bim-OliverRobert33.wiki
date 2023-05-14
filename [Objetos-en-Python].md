@@ -17,3 +17,8 @@ En **código** se vería:
              self.identificacion = i
 
      jose = Trabajador("Jose", "Samaniego", "1245")
+
+
+**Bibliografia:**
+* https://aprendepython.es/core/modularity/oop/
+* https://docs.python.org/es/3/tutorial/classes.html
