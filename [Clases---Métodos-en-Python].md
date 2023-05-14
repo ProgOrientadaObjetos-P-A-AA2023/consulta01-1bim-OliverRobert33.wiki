@@ -15,23 +15,15 @@ Algunos puntos en la clase Python:
 **Por ejemplo**
 
      class PrimeraClase:
-
-
           nombre = "Oliver"
-
-
           edad = 18
-
-
           cedula = 0000000000
 
 Para acceder se debe crear un objeto:
 
 
-     usuario1 = PrimeraClase()
-
-
-     print(usuario1.nombre) // Salida Oliver
+     usuario1 = PrimeraClase() # Primer objeto
+     print(usuario1.nombre) # Salida Oliver
 
 
 
