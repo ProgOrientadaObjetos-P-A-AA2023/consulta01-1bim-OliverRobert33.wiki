@@ -10,6 +10,7 @@ Algunos puntos en la clase Python:
 * Las clases se crean por **class** la palabra clave.
 * Los **atributos** son las variables que pertenecen a una clase.
 * Los atributos siempre son públicos y se puede acceder utilizando el operador punto (**.** ).
+* EL nombre de una clase siempre debe empezar en mayúscula no es obligatorio pero es importante para la legibilidad y entendimiento del código.
 
 **Por ejemplo**
 
@@ -32,3 +33,8 @@ Para acceder se debe crear un objeto:
 
      print(usuario1.nombre) // Salida Oliver
 
+
+
+**Bibliografia**
+* https://docs.python.org/es/3/tutorial/classes.html
+* https://www.geeksforgeeks.org/python-classes-and-objects/
