@@ -11,6 +11,10 @@ Creas una clase llamada Trabajador que tiene como atributos: nombre, apellido y 
 En **código** se vería: 
 
      class Trabajador():
+         nombre = ""
+         apellido = ""
+         identificacion = ""
+
          def __init__(self, n, a, i):
              self.nombre = n
              self.apellido = a
