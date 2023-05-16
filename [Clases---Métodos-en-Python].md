@@ -13,7 +13,7 @@ Algunos puntos en la clase Python:
 * EL nombre de una clase siempre debe empezar en mayúscula no es obligatorio pero es importante para la legibilidad y entendimiento del código.
 
 **Por ejemplo**
-
+ 
      class PrimeraClase:
           nombre = "Oliver"
           edad = 18
