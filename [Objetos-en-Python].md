@@ -6,22 +6,48 @@
 
 **Un ejemplo:**
 
-Creas una clase llamada Trabajador que tiene como atributos: nombre, apellido y identificación. Los objetos creados de esta clase seria trabajadores específicos con sus propias características.
+Crear una clase llamada Trabajador que tiene como atributos: nombre, apellido y identificación. Y presenta cada atributo
 
 En **código** se vería: 
 
+     # Creacion de la Clase
      class Trabajador():
-         nombre = ""
-         apellido = ""
-         identificacion = ""
+          # Atributos
+          nombre = "NNNN"
+          apellido = "AAAA"
+          identificacion = "IIII"
+     
+     trabajador1 = Trabajador() # Creacion del objeto
+     # Presentacion del objeto
+     print(trabajador1.nombre) # NNNN
+     print(trabajador1.apellido) # AAAA
+     print(trabajador1.identificacion) # IIII
 
-         def __init__(self, n, a, i):
-             self.nombre = n
-             self.apellido = a
-             self.identificacion = i
+Este es un ejemplo simple.
 
-     jose = Trabajador("Jose", "Samaniego", "1245")
+A continuación un ejemplo mas completo, se creara una clase con sus respectivos atributos, haremos uso del constructor `__init__` y del método `__str__`. Y en donde se podrán crear objetos con diferente información pero con las mismas cualidades.
 
+     # Creación de la Clase
+     class Trabajador():
+          # Atributos
+          nombre = ""
+          apellido = ""
+          identificacion = ""
+          def __init__(self, n, a, i):
+               self.nombre = n
+               self.apellidp = a
+               self.identificacion = i
+          def __str__ (self):
+               return f"Nombre: {self.nombre}\nApellido: {self.apellido}\nIdentificacion: {self.identificacion}"
+
+     trabajador1 = Trabajador("Roberto", "Loarte", "Ab23cd") # Creacion del objeto
+     print(trabajador1) # Presentacion del objeto
+
+     # Salida
+     Nombre: Roberto
+     Apellido: Loarte
+     Identificacion: Ab23cd
+     
 
 **Bibliografia:**
 * https://aprendepython.es/core/modularity/oop/
