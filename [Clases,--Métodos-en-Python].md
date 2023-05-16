@@ -24,8 +24,9 @@ Para acceder se debe crear un objeto:
 
      usuario1 = PrimeraClase() # Primer objeto
      print(usuario1.nombre) # Salida Oliver
+     print(usuario1.nombre) # Salida Oliver
 
-
+## **Metodos en Python**
 
 **Bibliografia**
 * https://docs.python.org/es/3/tutorial/classes.html
