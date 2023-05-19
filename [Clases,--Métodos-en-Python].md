@@ -48,3 +48,4 @@ Estos métodos comienzan y terminan con doble guion bajo **(__)**. Permiten defi
 **Bibliografia**
 * https://docs.python.org/es/3/tutorial/classes.html
 * https://www.geeksforgeeks.org/python-classes-and-objects/
+* https://www.youtube.com/watch?v=_AJL0R3FrkQ
