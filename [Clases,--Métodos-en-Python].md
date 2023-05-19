@@ -27,7 +27,23 @@ Para acceder se debe crear un objeto:
      print(usuario1.cedula) # Salida 0000
 
 ## **Métodos en Python**
+Algunos de los métodos mas comunes de python son: 
 
+**Métodos de instancia:** 
+
+Estos métodos son definidos dentro de una clase y se pueden llamar en instancias específicas de esa clase.Generalmente estos metodos toman **self** como su primer parámetro, que se refiere a la instancia en sí misma.
+
+**Métodos estáticos:**
+
+Estos métodos son similares a las funciones regulares, pero se definen dentro de una clase. A diferencia de los métodos de instancia, los métodos estáticos no tienen acceso a las instancias de la clase. Se definen usando el decorador **_@staticmethod._**
+
+**Métodos de clase:**
+
+Estos métodos se definen dentro de una clase y tienen acceso a la clase misma en lugar de a las instancias individuales. Los métodos de clase se definen usando el decorador **_@classmethod_** y toman la clase como su primer parámetro, generalmente llamado **cls** en lugar de **self**.
+
+**Métodos especiales:** 
+
+Estos métodos comienzan y terminan con doble guion bajo **(__)**. Permiten definir el comportamiento de la clase en situaciones específicas, como la inicialización **(__init__)**, representación **(__repr__)**, comparación **(__eq__, __lt__, etc.)**, operaciones aritméticas **(__add__, __sub__, etc.)**, entre otros.
 
 **Bibliografia**
 * https://docs.python.org/es/3/tutorial/classes.html
